@@ -1,0 +1,72 @@
+[
+  {
+    "id": "toothpaste",
+    "cat": "日用品",
+    "must": true,
+    "zh": "齒磨殿堂 專業修補牙膏 極致淨白",
+    "jp": "歯磨き堂 薬用ホワイトニング ペースト プレミアム",
+    "spec": "60g",
+    "qty": 1,
+    "twd": 663,
+    "jpy": 1848,
+    "store": "藥妝店 / LoFT",
+    "note": "含稅參考價",
+    "img": [
+      "images/toothpaste.jpg"
+    ]
+  },
+  {
+    "id": "eye_drops",
+    "cat": "眼藥水",
+    "must": true,
+    "zh": "樂敦 Lycee GLOW 抗疲勞眼藥水",
+    "jp": "ロート リセグロウ（第3類医薬品）",
+    "spec": "8ml",
+    "qty": 1,
+    "twd": 157,
+    "jpy": 833,
+    "store": "藥妝店",
+    "note": "第3類醫藥品，舒緩乾澀疲勞",
+    "img": [
+      "images/eye_drops1.jpg",
+      "images/eye_drops2.jpg"
+    ]
+  },
+  {
+    "id": "contact_cushion",
+    "cat": "隱形眼鏡",
+    "must": true,
+    "zh": "樂敦 me+me 隱形眼鏡裝戴輔助液",
+    "jp": "ロートメメ ロートモイストクッション",
+    "spec": "唐吉訶德限定款",
+    "qty": 1,
+    "twd": 0,
+    "jpy": 0,
+    "store": "唐吉訶德限定",
+    "note": "是裝戴輔助液，不是眼藥水",
+    "img": [
+      "images/contact_cushion1.png",
+      "images/contact_cushion2.png"
+    ]
+  },
+  {
+    "id": "hand_cream",
+    "cat": "保養品",
+    "must": true,
+    "zh": "高絲 CoenRich Q10 藥用美白護手霜（橘管潤澤）",
+    "jp": "コエンリッチ 薬用ホワイトニング ハンドクリーム モイストジェル",
+    "spec": "80g",
+    "qty": 1,
+    "twd": 188,
+    "jpy": 563,
+    "store": "藥妝店 / 唐吉訶德",
+    "note": "橘色管身潤澤型",
+    "img": [
+      "images/hand_cream1.jpg",
+      "images/hand_cream2.jpg",
+      "images/hand_cream3.jpg",
+      "images/hand_cream4.jpg",
+      "images/hand_cream5.jpg"
+    ]
+  }
+]
